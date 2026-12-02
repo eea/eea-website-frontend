@@ -5,7 +5,7 @@
     "package": "@eeacms/volto-matomo",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-matomo/src"
   },
   "volto-sentry-rancher-config": {
     "url": "git@github.com:eea/volto-sentry-rancher-config.git",
@@ -13,7 +13,7 @@
     "package": "@eeacms/volto-sentry-rancher-config",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-sentry-rancher-config/src"
   },
   "volto-corsproxy": {
     "url": "git@github.com:eea/volto-corsproxy.git",
@@ -21,7 +21,7 @@
     "package": "@eeacms/volto-corsproxy",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-corsproxy/src"
   },
   "volto-taxonomy": {
     "url": "git@github.com:eea/volto-taxonomy.git",
@@ -29,7 +29,7 @@
     "package": "@eeacms/volto-taxonomy",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-taxonomy/src"
   },
   "volto-object-widget": {
     "url": "git@github.com:eea/volto-object-widget.git",
@@ -37,7 +37,7 @@
     "package": "@eeacms/volto-object-widget",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-object-widget/src"
   },
   "volto-widget-toggle": {
     "url": "git@github.com:eea/volto-widget-toggle.git",
@@ -45,7 +45,7 @@
     "package": "@eeacms/volto-widget-toggle",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-widget-toggle/src"
   },
   "volto-widget-dataprovenance": {
     "url": "git@github.com:eea/volto-widget-dataprovenance.git",
@@ -53,7 +53,7 @@
     "package": "@eeacms/volto-widget-dataprovenance",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-widget-dataprovenance/src"
   },
   "volto-widget-temporal-coverage": {
     "url": "git@github.com:eea/volto-widget-temporal-coverage.git",
@@ -61,7 +61,7 @@
     "package": "@eeacms/volto-widget-temporal-coverage",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-widget-temporal-coverage/src"
   },
   "volto-widget-geolocation": {
     "url": "git@github.com:eea/volto-widget-geolocation.git",
@@ -69,7 +69,7 @@
     "package": "@eeacms/volto-widget-geolocation",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-widget-geolocation/src"
   },
   "volto-slate-metadata-mentions": {
     "url": "git@github.com:eea/volto-slate-metadata-mentions.git",
@@ -77,7 +77,7 @@
     "package": "@eeacms/volto-slate-metadata-mentions",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-slate-metadata-mentions/src"
   },
   "volto-slate-footnote": {
     "url": "git@github.com:eea/volto-slate-footnote.git",
@@ -85,7 +85,7 @@
     "package": "@eeacms/volto-slate-footnote",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-slate-footnote/src"
   },
   "volto-slate-zotero": {
     "url": "git@github.com:eea/volto-slate-zotero.git",
@@ -93,7 +93,7 @@
     "package": "@eeacms/volto-slate-zotero",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-slate-zotero/src"
   },
   "volto-accordion-block": {
     "url": "git@github.com:eea/volto-accordion-block.git",
@@ -101,7 +101,7 @@
     "package": "@eeacms/volto-accordion-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-accordion-block/src"
   },
   "volto-block-data-figure": {
     "url": "git@github.com:eea/volto-block-data-figure.git",
@@ -109,7 +109,7 @@
     "package": "@eeacms/volto-block-data-figure",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-block-data-figure/src"
   },
   "volto-block-divider": {
     "url": "git@github.com:eea/volto-block-divider.git",
@@ -117,7 +117,7 @@
     "package": "@eeacms/volto-block-divider",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-block-divider/src"
   },
   "volto-listing-block": {
     "url": "git@github.com:eea/volto-listing-block.git",
@@ -125,7 +125,7 @@
     "package": "@eeacms/volto-listing-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-listing-block/src"
   },
   "volto-metadata-block": {
     "url": "git@github.com:eea/volto-metadata-block.git",
@@ -133,7 +133,7 @@
     "package": "@eeacms/volto-metadata-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-metadata-block/src"
   },
   "volto-group-block": {
     "url": "git@github.com:eea/volto-group-block.git",
@@ -141,7 +141,7 @@
     "package": "@eeacms/volto-group-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-group-block/src"
   },
   "volto-columns-block": {
     "url": "git@github.com:eea/volto-columns-block.git",
@@ -149,7 +149,7 @@
     "package": "@eeacms/volto-columns-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-columns-block/src"
   },
   "volto-tabs-block": {
     "url": "git@github.com:eea/volto-tabs-block.git",
@@ -157,7 +157,7 @@
     "package": "@eeacms/volto-tabs-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-tabs-block/src"
   },
   "volto-block-image-cards": {
     "url": "git@github.com:eea/volto-block-image-cards.git",
@@ -165,7 +165,7 @@
     "package": "@eeacms/volto-block-image-cards",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-block-image-cards/src"
   },
   "volto-banner": {
     "url": "git@github.com:eea/volto-banner.git",
@@ -173,7 +173,7 @@
     "package": "@eeacms/volto-banner",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-banner/src"
   },
   "volto-resize-helper": {
     "url": "git@github.com:eea/volto-resize-helper.git",
@@ -181,7 +181,7 @@
     "package": "@eeacms/volto-resize-helper",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-resize-helper/src"
   },
   "volto-block-style": {
     "url": "git@github.com:eea/volto-block-style.git",
@@ -189,7 +189,7 @@
     "package": "@eeacms/volto-block-style",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-block-style/src"
   },
   "volto-eea-versions": {
     "url": "git@github.com:eea/volto-eea-versions.git",
@@ -197,7 +197,7 @@
     "package": "@eeacms/volto-eea-versions",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-versions/src"
   },
   "volto-eea-kitkat": {
     "url": "git@github.com:eea/volto-eea-kitkat.git",
@@ -205,7 +205,7 @@
     "package": "@eeacms/volto-eea-kitkat",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-kitkat/src"
   },
   "volto-embed": {
     "url": "git@github.com:eea/volto-embed.git",
@@ -213,7 +213,7 @@
     "package": "@eeacms/volto-embed",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-embed/src"
   },
   "volto-eea-design-system": {
     "url": "git@github.com:eea/volto-eea-design-system.git",
@@ -221,7 +221,7 @@
     "package": "@eeacms/volto-eea-design-system",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-design-system/src"
   },
   "volto-eea-website-theme": {
     "url": "git@github.com:eea/volto-eea-website-theme.git",
@@ -229,7 +229,7 @@
     "package": "@eeacms/volto-eea-website-theme",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-website-theme/src"
   },
   "volto-eea-website-policy": {
     "url": "git@github.com:eea/volto-eea-website-policy.git",
@@ -237,7 +237,7 @@
     "package": "@eeacms/volto-eea-website-policy",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-website-policy/src"
   },
   "volto-quote-block": {
     "url": "git@github.com:eea/volto-quote-block.git",
@@ -245,7 +245,7 @@
     "package": "@eeacms/volto-quote-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-quote-block/src"
   },
   "volto-statistic-block": {
     "url": "git@github.com:eea/volto-statistic-block.git",
@@ -253,7 +253,7 @@
     "package": "@eeacms/volto-statistic-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-statistic-block/src"
   },
   "volto-timeline-block": {
     "url": "git@github.com:eea/volto-timeline-block.git",
@@ -261,7 +261,7 @@
     "package": "@eeacms/volto-timeline-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-timeline-block/src"
   },
   "volto-slate-label": {
     "url": "git@github.com:eea/volto-slate-label.git",
@@ -269,7 +269,7 @@
     "package": "@eeacms/volto-slate-label",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-slate-label/src"
   },
   "volto-tags-block": {
     "url": "git@github.com:eea/volto-tags-block.git",
@@ -277,7 +277,7 @@
     "package": "@eeacms/volto-tags-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-tags-block/src"
   },
   "volto-description-block": {
     "url": "git@github.com:eea/volto-description-block.git",
@@ -285,7 +285,7 @@
     "package": "@eeacms/volto-description-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-description-block/src"
   },
   "volto-call-to-action-block": {
     "url": "git@github.com:eea/volto-call-to-action-block.git",
@@ -293,7 +293,7 @@
     "package": "@eeacms/volto-call-to-action-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-call-to-action-block/src"
   },
   "volto-searchlib": {
     "develop": true,
@@ -301,14 +301,14 @@
     "https": "https://github.com/eea/volto-searchlib.git",
     "package": "@eeacms/volto-searchlib",
     "branch": "develop",
-    "path": "src"
+    "path": "packages/volto-searchlib/src"
   },
   "volto-datahub": {
     "develop": true,
     "url": "git@github.com:eea/volto-datahub.git",
     "https": "https://github.com/eea/volto-datahub.git",
     "package": "@eeacms/volto-datahub",
-    "path": "src",
+    "path": "packages/volto-datahub/src",
     "branch": "develop"
   },
   "volto-globalsearch": {
@@ -316,7 +316,7 @@
     "url": "git@github.com:eea/volto-globalsearch.git",
     "https": "https://github.com/eea/volto-globalsearch.git",
     "package": "@eeacms/volto-globalsearch",
-    "path": "src",
+    "path": "packages/volto-globalsearch/src",
     "branch": "develop"
   },
   "volto-hero-block": {
@@ -325,35 +325,35 @@
     "package": "@eeacms/volto-hero-block",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-hero-block/src"
   },
   "volto-workflow-progress": {
     "url": "git@github.com:eea/volto-workflow-progress.git",
     "https": "https://github.com/eea/volto-workflow-progress.git",
     "package": "@eeacms/volto-workflow-progress",
     "branch": "develop",
-    "path": "src"
+    "path": "packages/volto-workflow-progress/src"
   },
   "volto-editing-progress": {
     "url": "git@github.com:eea/volto-editing-progress.git",
     "https": "https://github.com/eea/volto-editing-progress.git",
     "package": "@eeacms/volto-editing-progress",
     "branch": "develop",
-    "path": "src"
+    "path": "packages/volto-editing-progress/src"
   },
   "volto-sentry": {
     "url": "git@github.com:collective/volto-sentry.git",
     "https": "https://github.com/collective/volto-sentry.git",
     "package": "@plone-collective/volto-sentry",
     "branch": "main",
-    "path": "src"
+    "path": "packages/volto-sentry/src"
   },
   "volto-rss-provider": {
     "url": "git@github.com:collective/volto-rss-provider.git",
     "https": "https://github.com/collective/volto-rss-provider.git",
     "package": "@plone-collective/volto-rss-provider",
     "branch": "main",
-    "path": "src"
+    "path": "packages/volto-rss-provider/src"
   },
   "volto-redmine-helpdesk": {
     "url": "git@github.com:eea/volto-redmine-helpdesk.git",
@@ -361,7 +361,7 @@
     "package": "@eeacms/volto-redmine-helpdesk",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-redmine-helpdesk/src"
   },
   "volto-anchors": {
     "url": "git@github.com:eea/volto-anchors.git",
@@ -369,7 +369,7 @@
     "package": "@eeacms/volto-anchors",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-anchors/src"
   },
   "volto-widget-theme-picker": {
     "url": "git@github.com:eea/volto-widget-theme-picker.git",
@@ -377,7 +377,7 @@
     "package": "@eeacms/volto-widget-theme-picker",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-widget-theme-picker/src"
   },
   "volto-datablocks": {
     "url": "git@github.com:eea/volto-datablocks.git",
@@ -385,7 +385,7 @@
     "package": "@eeacms/volto-datablocks",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-datablocks/src"
   },
   "volto-plotlycharts": {
     "url": "git@github.com:eea/volto-plotlycharts.git",
@@ -393,7 +393,7 @@
     "package": "@eeacms/volto-plotlycharts",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-plotlycharts/src"
   },
   "volto-eea-map": {
     "url": "git@github.com:eea/volto-eea-map.git",
@@ -401,7 +401,7 @@
     "package": "@eeacms/volto-eea-map",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-eea-map/src"
   },
   "volto-tableau": {
     "url": "git@github.com:eea/volto-tableau.git",
@@ -409,14 +409,14 @@
     "package": "@eeacms/volto-tableau",
     "branch": "develop",
     "develop": true,
-    "path": "src"
+    "path": "packages/volto-tableau/src"
   },
   "volto-nextcloud-video-block": {
     "develop": true,
     "url": "git@github.com:eea/volto-nextcloud-video-block.git",
     "https": "https://github.com/eea/volto-nextcloud-video-block.git",
     "package": "@eeacms/volto-nextcloud-video-block",
-    "path": "src",
+    "path": "packages/volto-nextcloud-video-block/src",
     "branch": "develop"
   },
   "volto-citation": {
@@ -424,7 +424,7 @@
     "url": "git@github.com:eea/volto-citation.git",
     "https": "https://github.com/eea/volto-citation.git",
     "package": "@eeacms/volto-citation",
-    "path": "src",
+    "path": "packages/volto-citation/src",
     "branch": "develop"
   },
   "countup": {
@@ -432,7 +432,7 @@
     "url": "git@github.com:eea/countup.git",
     "https": "https://github.com/eea/countup.git",
     "package": "@eeacms/countup",
-    "path": "src",
+    "path": "packages/countup/src",
     "branch": "develop"
   },
   "volto-toolbar-actions": {
@@ -440,7 +440,7 @@
     "url": "git@github.com:eea/volto-toolbar-actions.git",
     "https": "https://github.com/eea/volto-toolbar-actions.git",
     "package": "@eeacms/volto-toolbar-actions",
-    "path": "src",
+    "path": "packages/volto-toolbar-actions/src",
     "branch": "develop"
   },
   "volto-controlpanel": {
@@ -448,7 +448,7 @@
     "url": "git@github.com:eea/volto-controlpanel.git",
     "https": "https://github.com/eea/volto-controlpanel.git",
     "package": "@eeacms/volto-controlpanel",
-    "path": "src",
+    "path": "packages/volto-controlpanel/src",
     "branch": "develop"
   },
   "volto-block-data-table": {
@@ -456,7 +456,7 @@
     "url": "git@github.com:eea/volto-block-data-table.git",
     "https": "https://github.com/eea/volto-block-data-table.git",
     "package": "@eeacms/volto-block-data-table",
-    "path": "src",
+    "path": "packages/volto-block-data-table/src",
     "branch": "develop"
   },
   "volto-block-toc": {
@@ -464,7 +464,7 @@
     "url": "git@github.com:eea/volto-block-toc.git",
     "https": "https://github.com/eea/volto-block-toc.git",
     "package": "@eeacms/volto-block-toc",
-    "path": "src",
+    "path": "packages/volto-block-toc/src",
     "branch": "develop"
   },
   "volto-embed-static-content": {
@@ -472,7 +472,7 @@
     "url": "git@github.com:eea/volto-embed-static-content.git",
     "https": "https://github.com/eea/volto-embed-static-content.git",
     "package": "@eeacms/volto-embed-static-content",
-    "path": "src",
+    "path": "packages/volto-embed-static-content/src",
     "branch": "develop"
   },
   "volto-embed-content": {
@@ -480,7 +480,7 @@
     "url": "git@github.com:eea/volto-embed-content.git",
     "https": "https://github.com/eea/volto-embed-content.git",
     "package": "@eeacms/volto-embed-content",
-    "path": "src",
+    "path": "packages/volto-embed-content/src",
     "branch": "develop"
   },
   "volto-eea-chatbot": {
@@ -488,7 +488,7 @@
     "url": "git@github.com:eea/volto-eea-chatbot.git",
     "https": "https://github.com/eea/volto-eea-chatbot.git",
     "package": "@eeacms/volto-eea-chatbot",
-    "path": "src",
+    "path": "packages/volto-eea-chatbot/src",
     "branch": "develop"
   },
   "volto-flourish": {
@@ -496,7 +496,7 @@
     "url": "git@github.com:eea/volto-flourish.git",
     "https": "https://github.com/eea/volto-flourish.git",
     "package": "@eeacms/volto-flourish",
-    "path": "src",
+    "path": "packages/volto-flourish/src",
     "branch": "develop"
   },
   "volto-design-tokens": {
@@ -504,7 +504,7 @@
     "url": "git@github.com:eea/volto-design-tokens.git",
     "https": "https://github.com/eea/volto-design-tokens.git",
     "package": "@eeacms/volto-design-tokens",
-    "path": "src",
+    "path": "packages/volto-design-tokens/src",
     "branch": "develop"
   },
   "volto-redirector": {
@@ -512,7 +512,7 @@
     "url": "git@github.com:eea/volto-redirector.git",
     "https": "https://github.com/eea/volto-redirector.git",
     "package": "@eeacms/volto-redirector",
-    "path": "src",
+    "path": "packages/volto-redirector/src",
     "branch": "develop"
   }
 }
