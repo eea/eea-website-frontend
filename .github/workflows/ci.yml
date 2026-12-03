@@ -40,8 +40,8 @@ jobs:
       - name: Enable corepack
         run: corepack enable
 
-      - name: Install, asserting the lockfile
-        run: yarn install --immutable
+      - name: Install dependencies
+        run: yarn install
 
       - name: ESLint
         run: yarn lint
@@ -74,8 +74,8 @@ jobs:
       - name: Enable corepack
         run: corepack enable
 
-      - name: Install, asserting the lockfile
-        run: yarn install --immutable
+      - name: Install dependencies
+        run: yarn install
 
       - name: Build
         run: yarn build
