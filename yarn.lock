@@ -3580,15 +3580,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-accordion-block@npm:14.0.0":
-  version: 14.0.0
-  resolution: "@eeacms/volto-accordion-block@npm:14.0.0"
+"@eeacms/volto-accordion-block@npm:14.1.0":
+  version: 14.1.0
+  resolution: "@eeacms/volto-accordion-block@npm:14.1.0"
   dependencies:
     "@eeacms/volto-widget-theme-picker": "*"
   peerDependencies:
     react: ^18.2.0
     react-dom: ^18.2.0
-  checksum: ef78a0a34f7456dab2495d914471c37b0a42f636c784b831d23421405a9bba263e1d71c4a10972476f83c38bd3a636f5eed83f82a738d0ae103d69a510277939
+  checksum: 9bfee15fed610b0b1a085ac8c1a0e7777dfb7bf91dc1d684fa65d5a25824ff99f04c3f2277d223b584b8711dd5efe1de1e42e25d13b5dc235137ab0b0cc49faa
   languageName: node
   linkType: hard
 
@@ -3903,9 +3903,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-eea-design-system@npm:1.70.0":
-  version: 1.70.0
-  resolution: "@eeacms/volto-eea-design-system@npm:1.70.0"
+"@eeacms/volto-eea-design-system@npm:1.70.1":
+  version: 1.70.1
+  resolution: "@eeacms/volto-eea-design-system@npm:1.70.1"
   dependencies:
     "@eeacms/countup": "*"
     "@eeacms/volto-corsproxy": "*"
@@ -3922,16 +3922,16 @@ __metadata:
     react-dom: ">=18.0.0"
     react-intl: ">=3.0.0"
     semantic-ui-react: ">=2.0.0"
-  checksum: edc448893c4d4c860ce10795e7a0ab2e4f915850f05cc2a7b0cc4fb5e1cb18b841a1cbd70b50c185a9d442745829ec0d713f1288199caf7b382b7e468f247bc9
+  checksum: fb29a3d2d0524f8d9b52e8aaa400127d619df3766bbc1afd24b6cd0dd5d4328ce33159adf07e80c02fd858681cbc1c9e1e74c120f7ce2dcb3500ce21dfd33f58
   languageName: node
   linkType: hard
 
-"@eeacms/volto-eea-kitkat@npm:35.0.0":
-  version: 35.0.0
-  resolution: "@eeacms/volto-eea-kitkat@npm:35.0.0"
+"@eeacms/volto-eea-kitkat@npm:35.1.0":
+  version: 35.1.0
+  resolution: "@eeacms/volto-eea-kitkat@npm:35.1.0"
   dependencies:
     "@eeacms/countup": 4.0.3
-    "@eeacms/volto-accordion-block": 14.0.0
+    "@eeacms/volto-accordion-block": 14.1.0
     "@eeacms/volto-anchors": 3.0.0
     "@eeacms/volto-banner": 6.0.0
     "@eeacms/volto-block-data-table": 3.0.0
@@ -3973,7 +3973,7 @@ __metadata:
   peerDependencies:
     react: ^18.2.0
     react-dom: ^18.2.0
-  checksum: 3b64a1a09cdd9b0a4ab0d658676314b918986cf397054aa328ddadfe713749de6fb4fe82f62dada57b2480e03d97d92b853452bf8acab451d47c50d0b77a6a43
+  checksum: 208a0c02a05c609c8b3aae77ec925347a0724532353a990f7bceed4abc22a9581497aaca393a109dae71d6619f785c800568ee5c486f263def7be458c30fd796
   languageName: node
   linkType: hard
 
@@ -16128,8 +16128,8 @@ __metadata:
     "@eeacms/volto-design-tokens": 3.0.0
     "@eeacms/volto-editing-progress": 4.0.0
     "@eeacms/volto-eea-chatbot": 5.0.0
-    "@eeacms/volto-eea-design-system": 1.70.0
-    "@eeacms/volto-eea-kitkat": 35.0.0
+    "@eeacms/volto-eea-design-system": 1.70.1
+    "@eeacms/volto-eea-kitkat": 35.1.0
     "@eeacms/volto-eea-map": 7.0.0
     "@eeacms/volto-eea-versions": 3.0.0
     "@eeacms/volto-eea-website-policy": 5.0.0
