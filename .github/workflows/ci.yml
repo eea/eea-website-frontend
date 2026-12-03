@@ -20,7 +20,7 @@ env:
 
 jobs:
   checks:
-    name: Lockfile, lint and formatting
+    name: Lint and formatting
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
