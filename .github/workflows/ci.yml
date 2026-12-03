@@ -77,8 +77,10 @@ jobs:
       - name: Install dependencies
         run: yarn install
 
-      - name: Create the add-on directory the build expects
-        run: mkdir -p src/addons
+      - name: Use the production jsconfig, as the Dockerfile does
+        run: |
+          cp jsconfig.json.prod jsconfig.json
+          mkdir -p src/addons
 
       - name: Build
         run: yarn build
