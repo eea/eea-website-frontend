@@ -77,7 +77,10 @@ jobs:
       - name: Install dependencies
         run: yarn install
 
+      - name: Create the add-on directory the build expects
+        run: mkdir -p src/addons
+
       - name: Build
         run: yarn build
         env:
-          NODE_OPTIONS: --max-old-space-size=8192
+          NODE_OPTIONS: --max-old-space-size=6144
