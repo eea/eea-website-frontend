@@ -108,8 +108,8 @@ overrides:
   '@eeacms/volto-design-tokens': 3.0.0
   '@eeacms/volto-editing-progress': 4.0.0
   '@eeacms/volto-eea-chatbot': 5.0.0
-  '@eeacms/volto-eea-design-system': 1.70.0
-  '@eeacms/volto-eea-kitkat': 35.0.0
+  '@eeacms/volto-eea-design-system': 1.70.1
+  '@eeacms/volto-eea-kitkat': 35.1.0
   '@eeacms/volto-eea-map': 7.0.0
   '@eeacms/volto-eea-versions': 3.0.0
   '@eeacms/volto-eea-website-policy': 5.0.0
@@ -167,11 +167,11 @@ importers:
         specifier: 5.0.0
         version: 5.0.0(@types/react@18.3.31)(encoding@0.1.13)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-eea-design-system':
-        specifier: 1.70.0
-        version: 1.70.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
+        specifier: 1.70.1
+        version: 1.70.1(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       '@eeacms/volto-eea-kitkat':
-        specifier: 35.0.0
-        version: 35.0.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react-loadable@5.5.0(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(uuid@14.0.2)
+        specifier: 35.1.0
+        version: 35.1.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react-loadable@5.5.0(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(uuid@14.0.2)
       '@eeacms/volto-eea-map':
         specifier: 7.0.0
         version: 7.0.0(@floating-ui/utils@0.2.12)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -2689,6 +2689,13 @@ packages:
       react: 18.2.0
       react-dom: 18.2.0
 
+  '@eeacms/volto-accordion-block@14.1.0':
+    resolution: {integrity: sha512-LUq7byo9YQS2vjt+Boqeb3Hju6CjhyNw2taE/VbMYP8jQhmlEwwBWL5KO5zw0IY80vYhPJXYOS04xiIvvabglg==}
+    engines: {node: '>=22.0.0'}
+    peerDependencies:
+      react: 18.2.0
+      react-dom: 18.2.0
+
   '@eeacms/volto-anchors@3.0.0':
     resolution: {integrity: sha512-d3qR80XyiBzLp4U26Kz3zWOET3Ckq07HuGyyfComOnYadr3VUqadjB9wq7164SHApUuJ/D9SOMgI4QuiSZbbGg==}
     engines: {node: '>=22.0.0'}
@@ -2829,8 +2836,8 @@ packages:
       react: 18.2.0
       react-dom: 18.2.0
 
-  '@eeacms/volto-eea-design-system@1.70.0':
-    resolution: {integrity: sha512-KMSh10z4+pP9Sx65jbkD17tWZCHkXtcdxLIBCxvY8CzuRe8P+9dYkLo0MbiQ012S20OcHeNn00fMD5+KUdzB+g==}
+  '@eeacms/volto-eea-design-system@1.70.1':
+    resolution: {integrity: sha512-HGDMBPj3CCLvJ3HfMcqBkE7LliyA3S0Az1S8tbfjeslNXKDiwwlmKFvw9g615z0axUQkdceDTJ6a2FMJBmT1xg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@plone/volto': workspace:*
@@ -2840,8 +2847,8 @@ packages:
       react-intl: '>=3.0.0'
       semantic-ui-react: '>=2.0.0'
 
-  '@eeacms/volto-eea-kitkat@35.0.0':
-    resolution: {integrity: sha512-V6akYWEYUKS6FsB7bflkKZ5qHkscaPkPNmJUMUlUdZK+dfrMz3RoOKPQYJ234J7gErkz/kdGmcksffnHs+9Q5g==}
+  '@eeacms/volto-eea-kitkat@35.1.0':
+    resolution: {integrity: sha512-tXHW7EK569L9oHL2pX9hHWRYg2z3+0X3dK2rlXFKhikUP1s+NDOcPSOrW8gChgTuUsEiVmNUUHuL8+TUWn0uxA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       react: 18.2.0
@@ -15583,6 +15590,12 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
+  '@eeacms/volto-accordion-block@14.1.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@eeacms/volto-widget-theme-picker': 4.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      react: 18.2.0
+      react-dom: 18.2.0(react@18.2.0)
+
   '@eeacms/volto-anchors@3.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       github-slugger: 1.4.0
@@ -15706,7 +15719,7 @@ snapshots:
   '@eeacms/volto-datahub@5.0.0(@plone/volto@core+packages+volto)(@types/express@4.17.25)(@types/react@18.3.31)(classnames@2.5.1)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))':
     dependencies:
       '@eeacms/volto-accordion-block': 14.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
-      '@eeacms/volto-eea-design-system': 1.70.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
+      '@eeacms/volto-eea-design-system': 1.70.1(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       '@eeacms/volto-globalsearch': 5.0.0(@types/express@4.17.25)(@types/react@18.3.31)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-listing-block': 12.0.0(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       feed: 4.2.2
@@ -15771,7 +15784,7 @@ snapshots:
       - encoding
       - supports-color
 
-  '@eeacms/volto-eea-design-system@1.70.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))':
+  '@eeacms/volto-eea-design-system@1.70.1(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))':
     dependencies:
       '@eeacms/countup': 4.0.3(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-corsproxy': 6.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -15790,10 +15803,10 @@ snapshots:
     transitivePeerDependencies:
       - jquery
 
-  '@eeacms/volto-eea-kitkat@35.0.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react-loadable@5.5.0(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(uuid@14.0.2)':
+  '@eeacms/volto-eea-kitkat@35.1.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react-loadable@5.5.0(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(uuid@14.0.2)':
     dependencies:
       '@eeacms/countup': 4.0.3(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
-      '@eeacms/volto-accordion-block': 14.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@eeacms/volto-accordion-block': 14.1.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-anchors': 3.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-banner': 6.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-data-table': 3.0.0(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -15886,7 +15899,7 @@ snapshots:
       '@eeacms/volto-anchors': 3.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-style': 10.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-toc': 10.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
-      '@eeacms/volto-eea-design-system': 1.70.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
+      '@eeacms/volto-eea-design-system': 1.70.1(@plone/volto@core+packages+volto)(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       '@eeacms/volto-group-block': 11.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@loadable/component': 5.16.7(react@18.2.0)
       '@plone/volto': link:core/packages/volto
