@@ -16,11 +16,12 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/develop' && github.ref != 'refs/heads/master' }}
 
 env:
-  NODE_VERSION: "22"
+  NODE_VERSION: "24"
+  CYPRESS_INSTALL_BINARY: "0"
 
 jobs:
   checks:
-    name: Lint and formatting
+    name: Lockfile, lint, typecheck and tests
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -30,27 +31,46 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
 
-      - name: Cache the yarn cache
+      - name: Enable pnpm
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.20.0 --activate
+
+      - name: Get pnpm store directory
+        id: pnpm-cache
+        shell: bash
+        run: echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_OUTPUT
+
+      - name: Cache the pnpm store
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          path: ~/.yarn/berry/cache
-          key: yarn-cache-${{ runner.os }}-${{ hashFiles('yarn.lock') }}
-          restore-keys: yarn-cache-${{ runner.os }}-
+          path: ${{ steps.pnpm-cache.outputs.STORE_PATH }}
+          key: pnpm-store-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: pnpm-store-${{ runner.os }}-
 
-      - name: Enable corepack
-        run: corepack enable
+      - name: Fetch Volto core
+        run: pnpm develop:core
 
-      - name: Install dependencies
-        run: yarn install
+      - name: Install, asserting the lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: Build workspace dependencies
+        run: pnpm build:deps
 
       - name: ESLint
-        run: yarn lint
+        run: pnpm lint
 
       - name: Prettier
-        run: yarn prettier
+        run: pnpm prettier
 
       - name: Stylelint
-        run: yarn stylelint
+        run: pnpm stylelint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Unit tests
+        run: pnpm test
 
   build:
     name: Production build
@@ -64,25 +84,36 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
 
-      - name: Cache the yarn cache
+      - name: Enable pnpm
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.20.0 --activate
+
+      - name: Get pnpm store directory
+        id: pnpm-cache
+        shell: bash
+        run: echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_OUTPUT
+
+      - name: Cache the pnpm store
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          path: ~/.yarn/berry/cache
-          key: yarn-cache-${{ runner.os }}-${{ hashFiles('yarn.lock') }}
-          restore-keys: yarn-cache-${{ runner.os }}-
+          path: ${{ steps.pnpm-cache.outputs.STORE_PATH }}
+          key: pnpm-store-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: pnpm-store-${{ runner.os }}-
 
-      - name: Enable corepack
-        run: corepack enable
+      - name: Fetch Volto core
+        run: pnpm develop:core
 
-      - name: Install dependencies
-        run: yarn install
+      - name: Install, asserting the lockfile
+        run: pnpm install --frozen-lockfile
 
-      - name: Use the production jsconfig, as the Dockerfile does
-        run: |
-          cp jsconfig.json.prod jsconfig.json
-          mkdir -p src/addons
+      - name: Build workspace dependencies
+        run: pnpm build:deps
 
       - name: Build
-        run: yarn build
+        run: pnpm build
         env:
           NODE_OPTIONS: --max-old-space-size=6144
+
+      - name: Check server dependencies
+        run: node packages/eea-website-frontend/scripts/check-server-dependencies.cjs
