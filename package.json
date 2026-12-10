@@ -103,6 +103,7 @@
   },
   "pnpm": {
     "overrides": {
+      "@eeacms/volto-banner": "github:eea/volto-banner#release-banner&path:/packages/volto-banner",
       "@eeacms/volto-block-data-figure": "10.0.0",
       "@eeacms/volto-citation": "3.0.0",
       "@eeacms/volto-datablocks": "10.0.0",
@@ -160,6 +161,7 @@
   },
   "dependencies": {
     "@babel/runtime": "^7.28.4",
+    "@eeacms/volto-banner": "github:eea/volto-banner#release-banner&path:/packages/volto-banner",
     "@eeacms/volto-block-data-figure": "10.0.0",
     "@eeacms/volto-citation": "3.0.0",
     "@eeacms/volto-datablocks": "10.0.0",

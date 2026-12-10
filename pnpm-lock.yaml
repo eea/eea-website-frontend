@@ -101,6 +101,7 @@ catalogs:
       version: 5.2.6
 
 overrides:
+  '@eeacms/volto-banner': github:eea/volto-banner#release-banner&path:/packages/volto-banner
   '@eeacms/volto-block-data-figure': 10.0.0
   '@eeacms/volto-citation': 3.0.0
   '@eeacms/volto-datablocks': 10.0.0
@@ -146,6 +147,9 @@ importers:
       '@babel/runtime':
         specifier: ^7.28.4
         version: 7.29.7
+      '@eeacms/volto-banner':
+        specifier: github:eea/volto-banner#release-banner&path:/packages/volto-banner
+        version: https://codeload.github.com/eea/volto-banner/tar.gz/b2d841343f16916ba22737a48cd9c2e24b9adf5a#path:/packages/volto-banner(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-data-figure':
         specifier: 10.0.0
         version: 10.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -2700,8 +2704,9 @@ packages:
       react: 18.2.0
       react-dom: 18.2.0
 
-  '@eeacms/volto-banner@6.0.0':
-    resolution: {integrity: sha512-3znyU4Ml9k9pXG2fzsYe9SuLEPEU6vM8OHzS1MzlqZrB1g/GHJxXPOzek5FR2MRcIFAqzRk9kl7EXltOPtHl6Q==}
+  '@eeacms/volto-banner@https://codeload.github.com/eea/volto-banner/tar.gz/b2d841343f16916ba22737a48cd9c2e24b9adf5a#path:/packages/volto-banner':
+    resolution: {path: /packages/volto-banner, tarball: https://codeload.github.com/eea/volto-banner/tar.gz/b2d841343f16916ba22737a48cd9c2e24b9adf5a}
+    version: 6.0.0
     engines: {node: '>=22.0.0'}
     peerDependencies:
       react: 18.2.0
@@ -4553,6 +4558,7 @@ packages:
   '@sentry/cli@1.77.3':
     resolution: {integrity: sha512-c3eDqcDRmy4TFz2bFU5Y6QatlpoBPPa8cxBooaS4aMQpnIdLYPF1xhyyiW0LQlDUNc3rRjNF7oN5qKoaRoMTQQ==}
     engines: {node: '>= 8'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/core@7.15.0':
@@ -15617,7 +15623,7 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@eeacms/volto-banner@6.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+  '@eeacms/volto-banner@https://codeload.github.com/eea/volto-banner/tar.gz/b2d841343f16916ba22737a48cd9c2e24b9adf5a#path:/packages/volto-banner(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
@@ -15824,7 +15830,7 @@ snapshots:
       '@eeacms/countup': 4.0.3(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-accordion-block': 14.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-anchors': 3.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
-      '@eeacms/volto-banner': 6.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@eeacms/volto-banner': https://codeload.github.com/eea/volto-banner/tar.gz/b2d841343f16916ba22737a48cd9c2e24b9adf5a#path:/packages/volto-banner(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-data-table': 3.0.0(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-block-divider': 9.0.0(@plone/volto@core+packages+volto)(classnames@2.5.1)(react-dom@18.2.0(react@18.2.0))(react-intl@3.12.1(@types/react@18.3.31)(react@18.2.0))(react@18.2.0)(semantic-ui-react@2.1.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0))
       '@eeacms/volto-block-image-cards': 5.0.1(classnames@2.5.1)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react-loadable@5.5.0(react@18.2.0))(react@18.2.0)(uuid@14.0.2)
