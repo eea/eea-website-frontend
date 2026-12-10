@@ -41,7 +41,7 @@ COPY --from=builder --chown=node:node /app/entrypoint.sh /app/entrypoint.sh
 
 ENV NODE_ENV=production
 
-USER node
+USER 1000:1000
 
 EXPOSE 3000 3001
 
