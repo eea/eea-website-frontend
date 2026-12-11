@@ -2376,8 +2376,8 @@ __metadata:
 
 "@eeacms/volto-banner@github:eea/volto-banner#release-banner-volto18":
   version: 5.1.2
-  resolution: "@eeacms/volto-banner@https://github.com/eea/volto-banner.git#commit=ba9784f2b3c621101fd5c13b1b5d75a0801144df"
-  checksum: 40a6eaf89c5a5c36d9331d735046b16eaf92b8f0c5bf5bc8ed920adec7793191b7f7b6705d3bd6b6ffe92c3e462f0215eda7159ca7a464dc86094e2abee444f2
+  resolution: "@eeacms/volto-banner@https://github.com/eea/volto-banner.git#commit=076729a0bff8c771019c99e90a0f8911f4e1024e"
+  checksum: 07fb423d779ef134cc4c4b768482363327caf476e06bb436cc53ce00e3291377c1d2f631965b12194f5f59b5b9b5ea62c293cbe4d455c04dd516ebbd14d54475
   languageName: node
   linkType: hard
 
