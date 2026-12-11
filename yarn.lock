@@ -2374,10 +2374,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eeacms/volto-banner@npm:5.1.2":
+"@eeacms/volto-banner@github:eea/volto-banner#release-banner-volto18":
   version: 5.1.2
-  resolution: "@eeacms/volto-banner@npm:5.1.2"
-  checksum: 9c3b502c83bafe74e3717f362ec327c985755d64f711bec80c34c1c94ad629538ea04e53aecad5736a3435f392308a0b11e0708079cc71b5ae6c1d38de0ebb84
+  resolution: "@eeacms/volto-banner@https://github.com/eea/volto-banner.git#commit=02ef5e7354952511ba4d7e88c93edb6368181039"
+  checksum: 89bd4bbf3d0b83152487b5ece26c44e213eaec51c79619d70bf17798fb1a4e17057c7ddb0f385b5c8502d45c7fd5489d32ae961fab8404e7f1e77b05f0c362e6
   languageName: node
   linkType: hard
 
@@ -14293,6 +14293,7 @@ __metadata:
     "@dnd-kit/core": 6.0.8
     "@dnd-kit/sortable": 7.0.2
     "@dnd-kit/utilities": 3.2.2
+    "@eeacms/volto-banner": "github:eea/volto-banner#release-banner-volto18"
     "@eeacms/volto-block-data-figure": 9.0.2
     "@eeacms/volto-citation": 2.0.1
     "@eeacms/volto-datablocks": 9.0.6
