@@ -1,22 +1,13 @@
 #!/usr/bin/env bash
-set -Ex
+set -Eeuo pipefail
 
-function apply_rebuild {
-  mkdir -p /app/src/addons
-  gosu node yarn develop
-  gosu node yarn
-  gosu node yarn build
-}
+SENTRY_SCRIPT="/app/node_modules/@plone-collective/volto-sentry/scripts/create-sentry-release.sh"
 
-# Should we re-build
-test -n "$REBUILD" && apply_rebuild
-
-# Upload source maps to Sentry (only when SENTRY_* env vars are set)
-gosu node ./node_modules/@plone-collective/volto-sentry/scripts/create-sentry-release.sh
-
-if [[ "$1" == "yarn"* ]]; then
+if [[ ("${1:-}" == "node" || "${1:-}" == */node) && "${*: -1}" == *"build/server.js" ]]; then
+  if [[ -x "$SENTRY_SCRIPT" && -n "${SENTRY_AUTH_TOKEN:-}" && -n "${SENTRY_URL:-}" && -n "${SENTRY_ORG:-}" && -n "${SENTRY_PROJECT:-}" && -n "${SENTRY_RELEASE:-}" ]]; then
+    "$SENTRY_SCRIPT" &
+  fi
   echo "Starting Volto"
-  exec gosu node "$@"
 fi
 
 exec "$@"

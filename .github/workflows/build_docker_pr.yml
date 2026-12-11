@@ -1,0 +1,73 @@
+name: Build Docker Image (PR)
+
+on:
+  pull_request:
+    branches:
+      - volto-18
+      - master
+    paths:
+      - Dockerfile
+      - entrypoint.sh
+      - jsconfig.json.prod
+      - razzle.config.js
+      - patches/**
+      - package.json
+      - yarn.lock
+      - .dockerignore
+      - .github/workflows/build_docker_pr.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Docker image without pushing
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: false
+          load: true
+          tags: eea-website-frontend:pr-test
+
+      - name: Smoke-test non-root read-only runtime
+        run: |
+          CID=$(docker run -d --rm \
+            --read-only \
+            --tmpfs /tmp:uid=1000,gid=1000,mode=0775 \
+            --cap-drop ALL \
+            --security-opt no-new-privileges \
+            --network none \
+            eea-website-frontend:pr-test)
+          trap 'docker rm -f "$CID" >/dev/null 2>&1 || true' EXIT
+          docker exec "$CID" sh -euc '
+            test "$(id -u)" = 1000
+            test "$(id -g)" = 1000
+            test "$HOME" = /tmp
+            test "$TMPDIR" = /tmp
+            ! command -v gosu >/dev/null
+            ! command -v npm >/dev/null
+            ! command -v npx >/dev/null
+            ! command -v yarn >/dev/null
+            ! command -v corepack >/dev/null
+            test -x /app/node_modules/@plone-collective/volto-sentry/scripts/create-sentry-release.sh
+            /app/node_modules/.bin/sentry-cli --version
+            test "$(stat -c %u:%g /app/build /app/node_modules /app/package.json /app/entrypoint.sh | sort -u)" = "0:0"
+          '
+          for i in $(seq 1 30); do
+            if docker exec "$CID" node -e "fetch('http://127.0.0.1:3000/ok').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))" 2>/dev/null; then
+              echo "Runtime /ok check passed"
+              exit 0
+            fi
+            sleep 1
+          done
+          docker logs "$CID" || true
+          exit 1
