@@ -32,18 +32,23 @@ WORKDIR /app/
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates \
  && apt-get clean \
- && rm -rf /var/lib/apt/lists/*
+ && rm -rf /var/lib/apt/lists/* \
+   /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+   /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+   /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-*
 
-COPY --from=builder --chown=node:node /app/build /app/build
-COPY --from=builder --chown=node:node /app/node_modules /app/node_modules
-COPY --from=builder --chown=node:node /app/package.json /app/package.json
-COPY --from=builder --chown=node:node /app/entrypoint.sh /app/entrypoint.sh
+COPY --from=builder --chown=0:0 /app/build /app/build
+COPY --from=builder --chown=0:0 /app/node_modules /app/node_modules
+COPY --from=builder --chown=0:0 /app/package.json /app/package.json
+COPY --from=builder --chown=0:0 /app/entrypoint.sh /app/entrypoint.sh
 
-ENV NODE_ENV=production
+ENV NODE_ENV=production \
+  HOME=/tmp \
+  TMPDIR=/tmp
 
 USER 1000:1000
 
-EXPOSE 3000 3001
+EXPOSE 3000
 
 ENTRYPOINT ["/app/entrypoint.sh"]
 CMD ["node", "build/server.js"]
