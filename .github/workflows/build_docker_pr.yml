@@ -8,6 +8,9 @@ on:
     paths:
       - Dockerfile
       - entrypoint.sh
+      - jsconfig.json.prod
+      - razzle.config.js
+      - patches/**
       - package.json
       - yarn.lock
       - .dockerignore
@@ -50,10 +53,13 @@ jobs:
             test "$(id -g)" = 1000
             test "$HOME" = /tmp
             test "$TMPDIR" = /tmp
+            ! command -v gosu >/dev/null
             ! command -v npm >/dev/null
             ! command -v npx >/dev/null
             ! command -v yarn >/dev/null
             ! command -v corepack >/dev/null
+            test -x /app/node_modules/@plone-collective/volto-sentry/scripts/create-sentry-release.sh
+            /app/node_modules/.bin/sentry-cli --version
             test "$(stat -c %u:%g /app/build /app/node_modules /app/package.json /app/entrypoint.sh | sort -u)" = "0:0"
           '
           for i in $(seq 1 30); do
