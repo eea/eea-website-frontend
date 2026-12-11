@@ -25,40 +25,43 @@ RUN --mount=type=cache,id=pnpm,target=/app/.pnpm-store,uid=1000 <<EOT
     pnpm rebuild @sentry/cli
     node packages/eea-website-frontend/scripts/check-server-dependencies.cjs
     test -x node_modules/.bin/sentry-cli
+    rm -rf /app/core/.git
 EOT
 
-FROM plone/frontend-prod-config:${VOLTO_VERSION}
+FROM node:24-slim
 
 LABEL maintainer="European Environment Agency <webadmin@eea.europa.eu>" \
       org.label-schema.name="eea-website-frontend" \
       org.label-schema.description="EEA Main Website Volto frontend image." \
       org.label-schema.vendor="European Environment Agency"
 
-COPY --from=builder /app/ /app/
+WORKDIR /app/core/packages/volto
 
-USER root
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends ca-certificates \
+ && apt-get clean \
+ && rm -rf /var/lib/apt/lists/* \
+   /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+   /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+   /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-*
 
-# Shared corepack cache owned by the runtime "node" user, so pnpm is not
-# downloaded from registry.npmjs.org on every container start.
-ENV COREPACK_HOME=/opt/corepack
+COPY --from=builder --chown=0:0 /app/core /app/core
+COPY --from=builder --chown=0:0 /app/packages /app/packages
+COPY --from=builder --chown=0:0 /app/node_modules /app/node_modules
+COPY --from=builder --chown=0:0 /app/package.json /app/package.json
+COPY --from=builder --chown=0:0 /app/volto.config.js /app/volto.config.js
+COPY --from=builder --chown=0:0 /app/entrypoint.sh /app/entrypoint.sh
 
-# ca-certificates: the slim base image has no system CA bundle, which sentry-cli
-# needs to upload source maps over HTTPS.
-RUN <<EOT
-    set -e
-    apt-get update
-    apt-get install -y --no-install-recommends ca-certificates
-    rm -rf /var/lib/apt/lists/*
-    CI=1 npm i -g corepack@latest
-    corepack enable pnpm
-    corepack prepare pnpm@10.20.0 --activate
-    chown -R node:node /opt/corepack
-    chmod +x /app/entrypoint.sh
-EOT
+RUN chmod 0755 /app/entrypoint.sh \
+ && ln -s core/packages/volto/build /app/build
 
-USER node
+ENV NODE_ENV=production \
+  HOME=/tmp \
+  TMPDIR=/tmp
 
-EXPOSE 3000 3001
+USER 1000:1000
+
+EXPOSE 3000
 
 ENTRYPOINT ["/app/entrypoint.sh"]
-CMD ["pnpm", "start:prod"]
+CMD ["node", "build/server.js"]
