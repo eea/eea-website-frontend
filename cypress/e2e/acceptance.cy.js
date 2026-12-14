@@ -66,7 +66,7 @@ describe('EEA website acceptance tests', () => {
   });
 
   it('Check if all main navigation buttons exist', () => {
-    const expectedButtons = ['Topics', 'Analysis and data', 'Countries', 'Newsroom', 'About us'];
+    const expectedButtons = ['Topics', 'Analysis and data', 'Our network', 'Newsroom', 'About us'];
 
     expectedButtons.forEach((buttonText) => {
       cy.contains('nav', buttonText).should('exist');
@@ -147,11 +147,13 @@ describe('EEA website acceptance tests', () => {
     cy.get('.listing-header').should('be.visible').first().find('a').click({ force: true });
   });
 
-  it('Test first query result in Countries', () => {
+  it('Test first query result in Our network', () => {
     cy.visit('/');
-    openMegaMenu('Countries');
-    clickMegaMenuLink('Austria');
-    cy.url().should('include', '/en/countries/eea-member-countries/austria');
+    openMegaMenu('Our network');
+    clickMegaMenuLink('EEA member countries');
+    cy.url().should('include', '/en/network/countries/eea-member-countries');
+    cy.contains('a', 'Austria').invoke('removeAttr', 'target').click();
+    cy.url().should('include', '/en/network/countries/eea-member-countries/austria');
     cy.scrollTo(0, 1000);
     cy.get('.listing-header').should('be.visible').first().find('a').invoke('removeAttr', 'target').click({ force: true });
   });
