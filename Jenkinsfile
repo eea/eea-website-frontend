@@ -137,7 +137,7 @@ pipeline {
         node(label: 'docker-big-jobs') {
           script {
             checkout scm
-            env.NODEJS_HOME = "${tool 'NodeJS'}"
+            env.NODEJS_HOME = "${tool 'NodeJS24'}"
             env.PATH="${env.NODEJS_HOME}/bin:${env.PATH}"
             env.CI=true
 
