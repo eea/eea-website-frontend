@@ -7,6 +7,7 @@ const addons = [
   '@eeacms/volto-embed-static-content',
   '@eeacms/volto-embed-content',
   '@eeacms/volto-datablocks',
+  '@eeacms/volto-slate-dataentity',
   '@eeacms/volto-plotlycharts',
   '@eeacms/volto-eea-map',
   '@eeacms/volto-tableau',
