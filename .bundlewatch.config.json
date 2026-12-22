@@ -37,10 +37,6 @@
         "maxSize": "545kB"
       },
       {
-        "path": "core/packages/volto/build/public/static/js/react-sortable*.js",
-        "maxSize": "70kB"
-      },
-      {
         "path": "core/packages/volto/build/public/static/js/citation*.js",
         "maxSize": "375kB"
       },
