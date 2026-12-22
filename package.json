@@ -44,7 +44,8 @@
   },
   "private": true,
   "workspaces": [
-    "src/addons/*"
+    "src/addons/*",
+    "!src/addons/volto-rss-provider"
   ],
   "theme": "@eeacms/volto-eea-website-theme",
   "addons": [
@@ -210,7 +211,7 @@
     "@eeacms/volto-citation": "2.0.1",
     "@eeacms/volto-eea-chatbot": "4.1.6",
     "@plone-collective/volto-authomatic": "2.0.4",
-    "@plone-collective/volto-rss-provider": "1.1.0",
+    "@plone-collective/volto-rss-provider": "3.0.0",
     "@plone-collective/volto-sentry": "1.0.2",
     "@eeacms/volto-flourish": "1.0.1",
     "volto-subsites": "4.0.0",
@@ -264,7 +265,7 @@
     "@loadable/component": "5.16.7",
     "@loadable/server": "5.16.7",
     "@plone-collective/volto-authomatic": "2.0.4",
-    "@plone-collective/volto-rss-provider": "1.1.0",
+    "@plone-collective/volto-rss-provider": "3.0.0",
     "@plone/scripts": "^3.6.0",
     "@plone/volto": "18.36.0",
     "@redux-devtools/extension": "^3.3.0",
