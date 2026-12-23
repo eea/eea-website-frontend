@@ -123,6 +123,7 @@ overrides:
   '@eeacms/volto-redirector': 2.0.0
   '@eeacms/volto-redmine-helpdesk': 3.0.0
   '@eeacms/volto-searchlib': 8.0.0
+  '@eeacms/volto-slate-dataentity': 5.0.1
   '@eeacms/volto-tableau': 10.0.0
   '@eeacms/volto-workflow-progress': 7.0.0
   '@plone-collective/volto-authomatic': 3.1.1
@@ -211,6 +212,9 @@ importers:
       '@eeacms/volto-searchlib':
         specifier: 8.0.0
         version: 8.0.0(@types/express@4.17.25)(@types/react@18.3.31)(encoding@0.1.13)(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@eeacms/volto-slate-dataentity':
+        specifier: 5.0.1
+        version: 5.0.1(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@eeacms/volto-tableau':
         specifier: 10.0.0
         version: 10.0.0(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -3018,6 +3022,9 @@ packages:
     peerDependencies:
       react: 18.2.0
       react-dom: 18.2.0
+
+  '@eeacms/volto-slate-dataentity@5.0.1':
+    resolution: {integrity: sha512-UjolBly3SRpiEIVqDIrAt6piPl7Itlo5eaMxejNCSLnzfkjFStepF6N9wVlLRolMCe9675H1fxTuqkJ6V31F2A==}
 
   '@eeacms/volto-slate-footnote@9.0.0':
     resolution: {integrity: sha512-rC+fhcyhI/BwoS43eeMbLxASC3Ye3vskHNzLdqeFdW902Zf2B8aH1kqfSSnuGqhqmJ+87c54t3N7vkgq/X4Fwg==}
@@ -16138,6 +16145,14 @@ snapshots:
     dependencies:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
+
+  '@eeacms/volto-slate-dataentity@5.0.1(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+    dependencies:
+      '@eeacms/volto-datablocks': 10.0.0(jquery@4.0.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+    transitivePeerDependencies:
+      - jquery
+      - react
+      - react-dom
 
   '@eeacms/volto-slate-footnote@9.0.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:

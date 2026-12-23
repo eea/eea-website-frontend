@@ -137,7 +137,7 @@ pipeline {
         node(label: 'docker-big-jobs') {
           script {
             checkout scm
-            env.NODEJS_HOME = "${tool 'NodeJS'}"
+            env.NODEJS_HOME = "${tool 'NodeJS24'}"
             env.PATH="${env.NODEJS_HOME}/bin:${env.PATH}"
             env.CI=true
 
@@ -158,8 +158,15 @@ pipeline {
               sh "docker run --rm -d --name=${env.BUILD_TAG}-backend --network=${networkName} --network-alias=backend -e SITE=Plone eeacms/eea-website-backend"
               sh "docker run --rm -d --name=${env.BUILD_TAG}-frontend --network=${networkName} -p 3000:3000 -e RAZZLE_INTERNAL_API_PATH=http://backend:8080/Plone -e RAZZLE_DEV_PROXY_API_PATH=http://backend:8080/Plone ${imageName}"
               sh 'pnpm exec wait-on --timeout 120000 http://localhost:3000'
-              sh 'pnpm cypress:smoke'
+              // Cypress runs in its own container: the nodes have no Xvfb or browser libraries.
+              // It shares the frontend's network, because the client calls the API on localhost:3000.
+              // The version must match the cypress devDependency in package.json.
+              sh "docker create --name=${env.BUILD_TAG}-cypress --network=container:${env.BUILD_TAG}-frontend --ipc=host -w /e2e -e CYPRESS_BASE_URL=http://localhost:3000 --entrypoint cypress cypress/included:15.16.0 run --config-file cypress.smoke.config.js"
+              sh "docker cp cypress.smoke.config.js ${env.BUILD_TAG}-cypress:/e2e/"
+              sh "docker cp cypress ${env.BUILD_TAG}-cypress:/e2e/"
+              sh "docker start -a ${env.BUILD_TAG}-cypress"
             } finally {
+              sh script: "docker rm -f ${env.BUILD_TAG}-cypress", returnStatus: true
               sh script: "docker rm -f ${env.BUILD_TAG}-frontend", returnStatus: true
               sh script: "docker rm -f ${env.BUILD_TAG}-backend", returnStatus: true
               sh script: "docker network rm ${networkName}", returnStatus: true
